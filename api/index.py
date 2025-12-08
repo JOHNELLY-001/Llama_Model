@@ -33,7 +33,7 @@ def generate_response():
         
         # Generate response using the Llama model
         completion = client.chat.completions.create(
-            model="meta-llama/Llama-3.1-8B-Instruct:fireworks-ai",
+            model="meta-llama/Llama-3.2-3B-Instruct:novita",
             messages=[
                 {"role": "user", "content": prompt}
             ],
